@@ -1,0 +1,28 @@
+# Black-Box Optimization Benchmark Dependencies
+
+# Core dependencies
+numpy>=1.19.0
+scipy>=1.5.0
+
+# BBOB - Black-Box Optimization Benchmarking
+coco-experiment>=2.6.3
+
+# Bayesmark - ML Hyperparameter Optimization
+bayesmark>=0.0.8
+scikit-learn>=0.24.0
+
+# LCBench - Learning Curve Benchmark
+# Note: LCBench data needs to be downloaded separately
+# lcbench>=1.0.0
+
+# HPO-B - Large-scale HPO Benchmark
+# Note: Requires downloading HPO-B data
+# hpob-handler>=0.1.0
+
+# ConfigSpace - Configuration space library (used by several benchmarks)
+ConfigSpace>=0.4.0
+
+# Additional utilities
+pandas>=1.2.0
+
+# Note: MechBench (mechanical engineering) has no extra dependencies

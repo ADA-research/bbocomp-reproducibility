@@ -1,0 +1,466 @@
+{
+  "RandomSearch": {
+    "MechBench-Welded": {
+      "success": true,
+      "value": 6.618509803258071
+    },
+    "MechBench-Spring": {
+      "success": true,
+      "value": 413386.0265245822
+    },
+    "MechBench-Pressure": {
+      "success": true,
+      "value": 27421.409401839395
+    },
+    "BBOB-20D": {
+      "success": true,
+      "value": 216.03515972828
+    },
+    "BBOB-40D": {
+      "success": true,
+      "value": 387.8521374152218
+    },
+    "Bayesmark-SVM-digits": {
+      "success": true,
+      "value": -0.9760712298274902
+    },
+    "Bayesmark-SVM-breast": {
+      "success": true,
+      "value": -0.9419753086419753
+    },
+    "Bayesmark-DT-digits": {
+      "success": true,
+      "value": -0.783528102392877
+    },
+    "Bayesmark-DT-diabetes": {
+      "success": true,
+      "value": -0.013574799289085004
+    },
+    "Bayesmark-RF-breast": {
+      "success": true,
+      "value": -0.9631021999443052
+    },
+    "Bayesmark-RF-wine": {
+      "success": true,
+      "value": -0.9608286252354049
+    },
+    "LCBench-adult": {
+      "success": true,
+      "value": 0.34881332204656595
+    },
+    "LCBench-fashion": {
+      "success": true,
+      "value": 0.4404465079981818
+    },
+    "HPO-B-5527": {
+      "success": true,
+      "value": 0.1666671814557521
+    }
+  },
+  "HEBO": {
+    "MechBench-Welded": {
+      "success": true,
+      "value": 8.786130345622487
+    },
+    "MechBench-Spring": {
+      "success": true,
+      "value": 31860.89264747992
+    },
+    "MechBench-Pressure": {
+      "success": true,
+      "value": 8200.419349304988
+    },
+    "BBOB-20D": {
+      "success": true,
+      "value": 83.86655978060242
+    },
+    "BBOB-40D": {
+      "success": true,
+      "value": 198.84558745220863
+    },
+    "Bayesmark-SVM-digits": {
+      "success": true,
+      "value": -0.9760712298274902
+    },
+    "Bayesmark-SVM-breast": {
+      "success": true,
+      "value": -0.9454655156409543
+    },
+    "Bayesmark-DT-digits": {
+      "success": true,
+      "value": -0.7863105175292153
+    },
+    "Bayesmark-DT-diabetes": {
+      "success": true,
+      "value": -0.013574799289085004
+    },
+    "Bayesmark-RF-breast": {
+      "success": true,
+      "value": -0.9648751508400633
+    },
+    "Bayesmark-RF-wine": {
+      "success": true,
+      "value": -0.9607344632768361
+    },
+    "LCBench-adult": {
+      "success": true,
+      "value": 0.025110442305612532
+    },
+    "LCBench-fashion": {
+      "success": true,
+      "value": 0.050271926543192944
+    },
+    "HPO-B-5527": {
+      "success": true,
+      "value": 0.08888895751713731
+    }
+  },
+  "TuRBO": {
+    "MechBench-Welded": {
+      "success": true,
+      "value": 2.921481279833091
+    },
+    "MechBench-Spring": {
+      "success": true,
+      "value": 63092.39796886653
+    },
+    "MechBench-Pressure": {
+      "success": true,
+      "value": 9142.292945629892
+    },
+    "BBOB-20D": {
+      "success": true,
+      "value": 118.34179876959612
+    },
+    "BBOB-40D": {
+      "success": true,
+      "value": 169.00800822427647
+    },
+    "Bayesmark-SVM-digits": {
+      "success": true,
+      "value": -0.9760712298274902
+    },
+    "Bayesmark-SVM-breast": {
+      "success": true,
+      "value": -0.9437111296760419
+    },
+    "Bayesmark-DT-digits": {
+      "success": true,
+      "value": -0.7863105175292153
+    },
+    "Bayesmark-DT-diabetes": {
+      "success": true,
+      "value": -0.013574799289085004
+    },
+    "Bayesmark-RF-breast": {
+      "success": true,
+      "value": -0.9631021999443052
+    },
+    "Bayesmark-RF-wine": {
+      "success": true,
+      "value": -0.9663841807909604
+    },
+    "LCBench-adult": {
+      "success": true,
+      "value": 0.04856346255992735
+    },
+    "LCBench-fashion": {
+      "success": true,
+      "value": 0.05095822289012322
+    },
+    "HPO-B-5527": {
+      "success": true,
+      "value": 0.06111057912635245
+    }
+  },
+  "Optuna": {
+    "MechBench-Welded": {
+      "success": true,
+      "value": 5.622932111395087
+    },
+    "MechBench-Spring": {
+      "success": true,
+      "value": 36135.98273589396
+    },
+    "MechBench-Pressure": {
+      "success": true,
+      "value": 10010.967953899479
+    },
+    "BBOB-20D": {
+      "success": true,
+      "value": 107.29129005465965
+    },
+    "BBOB-40D": {
+      "success": true,
+      "value": 145.49189287673263
+    },
+    "Bayesmark-SVM-digits": {
+      "success": true,
+      "value": -0.9760712298274902
+    },
+    "Bayesmark-SVM-breast": {
+      "success": true,
+      "value": -0.9454655156409543
+    },
+    "Bayesmark-DT-digits": {
+      "success": true,
+      "value": -0.7863105175292153
+    },
+    "Bayesmark-DT-diabetes": {
+      "success": true,
+      "value": -0.013574799289085004
+    },
+    "Bayesmark-RF-breast": {
+      "success": true,
+      "value": -0.9631021999443052
+    },
+    "Bayesmark-RF-wine": {
+      "success": true,
+      "value": -0.9607344632768361
+    },
+    "LCBench-adult": {
+      "success": true,
+      "value": 0.02763727084447283
+    },
+    "LCBench-fashion": {
+      "success": true,
+      "value": 0.03489086464333106
+    },
+    "HPO-B-5527": {
+      "success": true,
+      "value": 0.06944440153248363
+    }
+  },
+  "JetBrains": {
+    "MechBench-Welded": {
+      "success": true,
+      "value": 2.78626403275834
+    },
+    "MechBench-Spring": {
+      "success": true,
+      "value": 36847.916825102264
+    },
+    "MechBench-Pressure": {
+      "success": true,
+      "value": 7128.835873844191
+    },
+    "BBOB-20D": {
+      "success": true,
+      "value": 101.86201453340578
+    },
+    "BBOB-40D": {
+      "success": true,
+      "value": 173.53837634373332
+    },
+    "Bayesmark-SVM-digits": {
+      "success": true,
+      "value": -0.9760712298274902
+    },
+    "Bayesmark-SVM-breast": {
+      "success": true,
+      "value": -0.9437204121414647
+    },
+    "Bayesmark-DT-digits": {
+      "success": true,
+      "value": -0.7863105175292153
+    },
+    "Bayesmark-DT-diabetes": {
+      "success": true,
+      "value": -0.013574799289085004
+    },
+    "Bayesmark-RF-breast": {
+      "success": true,
+      "value": -0.9648751508400633
+    },
+    "Bayesmark-RF-wine": {
+      "success": true,
+      "value": -0.9607344632768361
+    },
+    "LCBench-adult": {
+      "success": true,
+      "value": 0.0
+    },
+    "LCBench-fashion": {
+      "success": true,
+      "value": 0.0
+    },
+    "HPO-B-5527": {
+      "success": true,
+      "value": 0.058333667953961124
+    }
+  },
+  "Rapids-TuRBO": {
+    "MechBench-Welded": {
+      "success": true,
+      "value": 3.854101619389537
+    },
+    "MechBench-Spring": {
+      "success": true,
+      "value": 34218.53228189263
+    },
+    "MechBench-Pressure": {
+      "success": true,
+      "value": 8480.363211061223
+    },
+    "BBOB-20D": {
+      "success": true,
+      "value": 109.16022371747084
+    },
+    "BBOB-40D": {
+      "success": true,
+      "value": 208.91681228315161
+    },
+    "Bayesmark-SVM-digits": {
+      "success": true,
+      "value": -0.9760712298274902
+    },
+    "Bayesmark-SVM-breast": {
+      "success": true,
+      "value": -0.9454655156409543
+    },
+    "Bayesmark-DT-digits": {
+      "success": true,
+      "value": -0.7829716193656093
+    },
+    "Bayesmark-DT-diabetes": {
+      "success": true,
+      "value": -0.015857694429123003
+    },
+    "Bayesmark-RF-breast": {
+      "success": true,
+      "value": -0.9631021999443052
+    },
+    "Bayesmark-RF-wine": {
+      "success": true,
+      "value": -0.9662900188323919
+    },
+    "LCBench-adult": {
+      "success": true,
+      "value": 0.03607673383705955
+    },
+    "LCBench-fashion": {
+      "success": true,
+      "value": 0.03593209210663451
+    },
+    "HPO-B-5527": {
+      "success": true,
+      "value": 0.08611050190026742
+    }
+  },
+  "Rapids-SkOpt": {
+    "MechBench-Welded": {
+      "success": true,
+      "value": 8.155070544208405
+    },
+    "MechBench-Spring": {
+      "success": true,
+      "value": 67734.04292789748
+    },
+    "MechBench-Pressure": {
+      "success": true,
+      "value": 26254.929896118883
+    },
+    "BBOB-20D": {
+      "success": true,
+      "value": 143.18507591763444
+    },
+    "BBOB-40D": {
+      "success": true,
+      "value": 384.1220286045565
+    },
+    "Bayesmark-SVM-digits": {
+      "success": true,
+      "value": -0.9760712298274902
+    },
+    "Bayesmark-SVM-breast": {
+      "success": true,
+      "value": -0.9454655156409543
+    },
+    "Bayesmark-DT-digits": {
+      "success": true,
+      "value": -0.7863105175292153
+    },
+    "Bayesmark-DT-diabetes": {
+      "success": true,
+      "value": -0.013574799289085004
+    },
+    "Bayesmark-RF-breast": {
+      "success": true,
+      "value": -0.9631021999443052
+    },
+    "Bayesmark-RF-wine": {
+      "success": true,
+      "value": -0.9662900188323916
+    },
+    "LCBench-adult": {
+      "success": true,
+      "value": 0.04293694690839931
+    },
+    "LCBench-fashion": {
+      "success": true,
+      "value": 0.07525703578089096
+    },
+    "HPO-B-5527": {
+      "success": true,
+      "value": 0.0916674131340072
+    }
+  },
+  "Rapids-PySOT": {
+    "MechBench-Welded": {
+      "success": true,
+      "value": 4.606327214827692
+    },
+    "MechBench-Spring": {
+      "success": true,
+      "value": 130323.75149554876
+    },
+    "MechBench-Pressure": {
+      "success": true,
+      "value": 44372.76527558672
+    },
+    "BBOB-20D": {
+      "success": true,
+      "value": 83.23773086737911
+    },
+    "BBOB-40D": {
+      "success": true,
+      "value": 186.55654089518342
+    },
+    "Bayesmark-SVM-digits": {
+      "success": true,
+      "value": -0.9760712298274902
+    },
+    "Bayesmark-SVM-breast": {
+      "success": true,
+      "value": -0.9437111296760419
+    },
+    "Bayesmark-DT-digits": {
+      "success": true,
+      "value": -0.783528102392877
+    },
+    "Bayesmark-DT-diabetes": {
+      "success": true,
+      "value": -0.013574799289085004
+    },
+    "Bayesmark-RF-breast": {
+      "success": true,
+      "value": -0.9648473034437947
+    },
+    "Bayesmark-RF-wine": {
+      "success": true,
+      "value": -0.9663841807909604
+    },
+    "LCBench-adult": {
+      "success": true,
+      "value": 0.1126518165122548
+    },
+    "LCBench-fashion": {
+      "success": true,
+      "value": 0.08857126972891333
+    },
+    "HPO-B-5527": {
+      "success": true,
+      "value": 0.15833335904962093
+    }
+  }
+}

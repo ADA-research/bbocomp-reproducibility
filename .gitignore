@@ -1,0 +1,41 @@
+# Large HPO-B data files (exceed GitHub's 100 MB limit - keep locally only)
+hpob-data/meta-test-dataset.json
+hpob-data/meta-train-dataset-augmented.json
+hpob-data/meta-train-dataset.json
+hpob-data/meta-validation-dataset.json
+
+# Virtual environments
+venvs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
